@@ -1,47 +1,76 @@
-<!DOCTYPE html>
-<html lang="en">
+<!doctype html>
+<html lang="da">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>THJ.DK ApS</title>
-  <meta name="description" content="THJ.DK ApS develops and publishes games and apps." />
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>THJ.DK ApS · Fra prototype til produkt</title>
+  <meta name="description" content="Thomas Hagen udvikler digitale produkter og teknologiske platforme i THJ.DK. Se kortspillet Kasino og kontakt Thomas.">
+  <meta name="theme-color" content="#060f1c">
+  <meta property="og:image" content="https://thj.dk/THJ-cover.png">
+  <link rel="icon" href="THJ-logo.png">
   <style>
-    :root { color-scheme: light dark; }
-    body {
-      margin: 0; padding: 3rem 1.25rem 4rem;
-      font: 17px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-      color: #eaeaea; background: #0b3d2e;
+    * { box-sizing: border-box }
+    body { margin: 0; background: #060f1c; color: #f7faff; font: 1rem/1.6 system-ui, sans-serif }
+    header, main, footer { width: min(88%, 1160px); margin: auto }
+    header, footer, section, nav { display: flex; align-items: center; justify-content: space-between; gap: 1rem }
+    header { padding: 2rem 0 }
+    strong { font: 1000 2rem/1 Arial, sans-serif; letter-spacing: -.06em }
+    span, a:hover { color: #32e2d2 }
+    a { color: inherit; text-decoration: none }
+    header a, nav a { border: 1px solid #405265; padding: .65rem 1.15rem; border-radius: 2rem; font-weight: 600 }
+    header a:hover, nav a:hover { border-color: #32e2d2 }
+    article { display: grid; grid-template-columns: 53% 47%; align-items: center; padding: clamp(2rem,6vw,6rem) 0 }
+    h1, h2 { margin: 0; line-height: 1.03; letter-spacing: -.055em }
+    h1 { font-size: clamp(2.5rem,6vw,5.25rem) }
+    p, address { color: #b6c5d6; font-style: normal; margin: 0 }
+    article p { max-width: 48ch; font-size: clamp(1rem,1.4vw,1.2rem); margin-top: 1.6rem }
+    .art { aspect-ratio: 1.23; background: url(THJ-cover.png) right center / 206% auto no-repeat; mask-image: radial-gradient(ellipse 66% 64%, black 70%, transparent 100%) }
+    section, footer { border-top: 1px solid #243244; padding: 2.4rem 0; flex-wrap: wrap }
+    h2 { font-size: 2rem; margin-bottom: .45rem }
+    nav { flex-wrap: wrap; gap: .75rem }
+    nav a:first-child { background: #36e0d0; border-color: transparent; color: #061521 }
+    nav a:first-child:hover { background: #83f6eb }
+    footer { font-size: .9rem; color: #b6c5d6 }
+    footer a { text-decoration: underline; text-underline-offset: .25em }
+    @media (max-width: 760px) {
+      header { padding: 1.3rem 0 }
+      strong { font-size: 1.6rem }
+      article { grid-template-columns: 1fr; gap: 1rem; padding-bottom: 1rem }
+      h1 { font-size: clamp(2rem,10vw,4rem) }
+      .art { width: min(100%, 390px); margin: auto }
+      nav a, header a { font-size: .9rem; padding: .6rem .9rem }
+      section, footer { align-items: start; flex-direction: column }
     }
-    main { max-width: 40rem; margin: 0 auto; }
-    h1 { font-size: 2rem; margin: 0 0 .25rem; }
-    .sub { color: #9fc7b6; margin: 0 0 2.5rem; }
-    h2 { font-size: 1.15rem; margin: 2rem 0 .5rem; color: #ffd24a; }
-    a { color: #7fd8ff; }
-    address { font-style: normal; }
-    ul { padding-left: 1.2rem; }
   </style>
 </head>
 <body>
+  <header>
+    <strong>THJ<span>.</span>DK</strong>
+    <a href="mailto:thj@thj.dk">Kontakt mig <span aria-hidden="true">↗</span></a>
+  </header>
   <main>
-    <h1>THJ.DK ApS</h1>
-    <p class="sub">We develop and publish games and apps.</p>
-
-    <h2>Our apps</h2>
-    <ul>
-      <li>Kasino Card Game, the classic Danish card game, on the <a href="https://apps.apple.com/app/id6748325709">App Store</a> and <a href="https://play.google.com/store/apps/details?id=dk.thj.kasino">Google Play</a>.</li>
-    </ul>
-
-    <h2>Company</h2>
-    <address>
-      THJ.DK ApS<br />
-      Buderupvej 9<br />
-      2730 Herlev<br />
-      Denmark<br />
-      CVR 30531280
-    </address>
-
-    <h2>Contact</h2>
-    <p><a href="mailto:thj@thj.dk">thj@thj.dk</a></p>
+    <article>
+      <div>
+        <h1>Fra prototype<br>til produkt<span>.</span></h1>
+        <p>THJ.DK er Thomas Hagens virksomhed, grundlagt i 2008. Jeg udvikler digitale produkter og teknologiske platforme. Til daglig arbejder jeg hos Phone.inc og bygger egne produkter i regi af THJ.DK.</p>
+      </div>
+      <div class="art" aria-hidden="true"></div>
+    </article>
+    <section aria-labelledby="kasino">
+      <div>
+        <h2 id="kasino">Kasino</h2>
+        <p>Det klassiske danske kortspil til iPhone og Android.</p>
+      </div>
+      <nav aria-label="Hent Kasino">
+        <a href="https://apps.apple.com/app/id6748325709">App Store ↗</a>
+        <a href="https://play.google.com/store/apps/details?id=dk.thj.kasino">Google Play ↗</a>
+      </nav>
+    </section>
   </main>
+  <footer>
+    <address>THJ.DK ApS · Buderupvej 9 · 2730 Herlev · Danmark</address>
+    <div>CVR 30531280</div>
+    <a href="mailto:thj@thj.dk">thj@thj.dk</a>
+  </footer>
 </body>
 </html>
